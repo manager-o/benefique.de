@@ -49,7 +49,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #c9
 @keyframes drift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(4vw,3vh) scale(1.12)}100%{transform:translate(-3vw,-2vh) scale(.94)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"D.Benefique — Elixir of Radiance და NAD+ პაჩები","description":"ერთ წუთში გაიცანით Elixir of Radiance და D.Benefique-ის NAD+ პაჩები: რას აკეთებს თითოეული და როგორ გამოიყენება.","thumbnailUrl":["https://benefique.de/img/benefique-ad-poster.jpg"],"uploadDate":"2026-12-07","duration":"PT1M7S","contentUrl":"https://benefique.de/img/benefique-ad.mp4","inLanguage":"ka"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"D.Benefique — Elixir of Radiance და NAD+ პაჩები","description":"ერთ წუთში გაიცანით Elixir of Radiance და D.Benefique-ის NAD+ პაჩები: რას აკეთებს თითოეული და როგორ გამოიყენება.","thumbnailUrl":["https://benefique.de/img/benefique-ad-poster.jpg"],"uploadDate":"2026-12-07","duration":"PT1M7S","contentUrl":"https://benefique.de/img/D.Benefique-reklama-9x16.mp4","inLanguage":"ka"}</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
@@ -240,7 +240,7 @@ html[lang=en] .hero h1,html[lang=ru] .hero h1{font-size:clamp(40px,5.4vw,72px)}
 <div class="wrap">
 <div class="vt1 rv"><p class="kick">D.Benefique</p><h2 class="h" data-t="vid.h">ბრწყინვალება მოძრაობაში</h2><p class="lead" data-t="vid.p">ერთ წუთში გაიცანით Elixir of Radiance და NAD+ პაჩები: რას აკეთებს თითოეული და როგორ გამოიყენება.</p></div>
 <div class="phone rv" id="vphone" style="--d:.1s"><div class="scr">
-<video id="vplayer" playsinline preload="none" poster="img/benefique-ad-poster.jpg" data-src="img/benefique-ad.mp4" width="540" height="960" data-aria="aria.vid" aria-label="D.Benefique-ის სარეკლამო ვიდეო">
+<video id="vplayer" playsinline preload="none" poster="img/benefique-ad-poster.jpg" data-src="img/D.Benefique-reklama-9x16.mp4" data-src-lite="img/benefique-ad.mp4" width="1080" height="1920" data-aria="aria.vid" aria-label="D.Benefique-ის სარეკლამო ვიდეო">
 <track kind="subtitles" srclang="en" label="English" src="img/benefique-ad.en.vtt">
 <track kind="subtitles" srclang="ru" label="Русский" src="img/benefique-ad.ru.vtt">
 </video>
@@ -541,7 +541,8 @@ if(vph&&vid){
   const $=id=>document.getElementById(id),vpp=$('vpp'),vmute=$('vmute'),vtrack=$('vtrack'),vbarI=vtrack.querySelector('i'),chapBtns=[...document.querySelectorAll('#chap button')],chapT=chapBtns.map(b=>+b.dataset.t0);
   const saveData=!!(navigator.connection&&navigator.connection.saveData),autoPreview=!reduce&&!saveData;
   let loaded=false,started=false,pend=null;
-  const load=()=>{if(loaded)return;loaded=true;vid.src=vid.dataset.src;vid.load();syncTracks()};
+  const pick=()=>{const c=navigator.connection||{};return c.saveData||/(^|-)(2g|3g)$/.test(c.effectiveType||'')?vid.dataset.srcLite:vid.dataset.src};
+  const load=()=>{if(loaded)return;loaded=true;vid.src=pick();vid.load();syncTracks()};
   const seek=t=>{if(vid.readyState<1)pend=t;else vid.currentTime=t};
   vid.addEventListener('loadedmetadata',()=>{if(pend!=null){vid.currentTime=pend;pend=null}});
   const icon=(b,id)=>b.querySelector('use').setAttribute('href','#'+id);
