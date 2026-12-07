@@ -9,221 +9,454 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://benefique.de/">
 <meta property="og:title" content="D.Benefique — Elixir of Radiance">
-<meta property="og:description" content="პრემიუმ კანის მოვლა და NAD+ პაჩები აშშ-დან.">
+<meta property="og:description" content="პრემიუმ კანის მოვლა და NAD+ პაჩები აშშ-დან · Premium skincare and NAD+ patches from the USA">
 <meta property="og:image" content="https://benefique.de/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234a0f20'/%3E%3Cpath d='M32 9C47 20 17 31 32 40S47 54 32 57' fill='none' stroke='%23e5ca93' stroke-width='5' stroke-linecap='round' stroke-dasharray='0 8'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#4a0f22">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234a0f22'/%3E%3Cpath d='M32 9C47 20 17 31 32 40S47 54 32 57' fill='none' stroke='%23f3dcab' stroke-width='5' stroke-linecap='round' stroke-dasharray='0 8'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Noto+Sans+Georgian:wght@400;500;600&family=Noto+Serif+Georgian:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@400;500;600&family=Noto+Sans+Georgian:wght@400;500;600&family=Noto+Serif+Georgian:wght@400;500;600&display=swap">
 <style>
-/* VOICE: calm, luxurious, airy — a premium beauty brand speaking to Georgian customers.
-   IDEA: the brand's own packaging — wine jar, white interior, navy NAD+ sleeve, gold foil.
-   PICTURE: the brand's real product photos, framed like a boutique window: patches, the Elixir jar, the NAD+ box.
-   COLOUR and TYPE: wine dominant, white support, champagne gold accent, navy for NAD+; the real logo, Cormorant Garamond + Noto Serif/Sans Georgian.
-   LAYOUT: centred hero with a photo triptych, product cards, a label-style fact panel, FAQ, contact band. */
-:root{--bg:#fff;--pearl:#f6f1ec;--ink:#2b1519;--mute:#6b575b;--line:#e9dfd7;--gold:#8a6633;--goldl:#e5ca93;--rose:#5e1629;--btn:#5e1629;--btnink:#fff;--wine:#4a0f20;--navy:#1c2850;--panel:#fff;--panelh:#1c2850;--foot:#2a0812}
-@supports (color:light-dark(#000,#fff)){:root{color-scheme:light dark;--bg:light-dark(#fff,#151012);--pearl:light-dark(#f6f1ec,#1d1619);--ink:light-dark(#2b1519,#f3ebe6);--mute:light-dark(#6b575b,#bba9a6);--line:light-dark(#e9dfd7,#352a2d);--gold:light-dark(#8a6633,#dcbf88);--rose:light-dark(#5e1629,#e8cf9c);--btn:light-dark(#5e1629,#e5ca93);--btnink:light-dark(#fff,#2b0a14);--wine:light-dark(#4a0f20,#2c0913);--navy:light-dark(#1c2850,#111833);--panel:light-dark(#fff,#0b1126);--panelh:light-dark(#1c2850,#e5ca93);--foot:light-dark(#2a0812,#0d090a)}}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* VOICE: a luxury beauty house — calm, warm, confident; three languages.
+   IDEA: the brand's packaging come alive — wine lacquer, champagne-gold foil, the dotted helix of the logo rising like radiance.
+   PICTURE: the real jar framed in a glass arch under a moving gold helix, patch photos floating around it, gold dust drifting up.
+   COLOUR and TYPE: wine dominant, ivory support, champagne gold accent, navy for NAD+; Cormorant Garamond + Noto Serif/Sans Georgian, Montserrat for EN/RU.
+   LAYOUT: contact strip, glass header, split hero, gold marquee, product cards, ritual tiles, NAD+ lab band, gallery, FAQ, contact cards, footer. */
+:root{--w9:#22060e;--w8:#33091a;--w7:#4a0f22;--w6:#64182f;--rose:#b0546c;--g:#d9b77f;--g2:#f3dcab;--gi:#8a6633;--iv:#fbf7f2;--pe:#f3ece4;--ink:#2a1418;--mu:#6b585c;--ln:rgba(42,20,24,.12);color-scheme:light}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "Noto Sans Georgian","Noto Sans",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Noto Serif Georgian",Georgia,serif;font-weight:500;line-height:1.15;text-wrap:balance;margin:0}
-.band{padding:clamp(52px,7vw,104px) max(5vw,16px)}.wrap{max-width:1240px;margin-inline:auto}a{color:inherit}img{max-width:100%}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--iv);color:var(--ink);font:16.5px/1.7 "Noto Sans Georgian","Montserrat",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+html[lang=en] body,html[lang=ru] body{font-family:"Montserrat","Noto Sans Georgian",system-ui,sans-serif;font-size:16px}
+.h{font-family:"Noto Serif Georgian","Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.15;text-wrap:balance;margin:0}
+html[lang=en] .h,html[lang=ru] .h{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.06}
+a{color:inherit}img{max-width:100%;height:auto;display:block}.wrap{max-width:1240px;margin-inline:auto}.nw{white-space:nowrap}
+.band{position:relative;padding:clamp(64px,8vw,120px) max(5vw,18px)}
 .lg{display:block;background:currentColor;-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;border-radius:999px;border:1px solid transparent;font:inherit;font-weight:500;text-decoration:none;cursor:pointer}
-.btn.gold{background:var(--goldl);color:#3a0c18}.btn.gold:hover{background:#f0daa9}
-.btn.line{background:none;color:#fff;border-color:rgba(229,202,147,.6)}.btn.line:hover{background:rgba(255,255,255,.08)}
-.btn.main{background:var(--btn);color:var(--btnink)}
-a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid #b8873f;outline-offset:3px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.ico{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 26px;border-radius:999px;border:1px solid transparent;font:inherit;font-weight:500;text-decoration:none;cursor:pointer;transition:transform .3s,box-shadow .3s,background .3s}
+.btn:hover{transform:translateY(-2px)}
+.btn.gold{background:linear-gradient(135deg,var(--g2),var(--g) 55%,#c49a5a);color:var(--w8);box-shadow:0 12px 30px -12px rgba(217,183,127,.7)}
+.btn.gold::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-120%);transition:transform .8s}
+.btn.gold:hover::after{transform:translateX(120%)}
+.btn.ghost{border-color:rgba(243,220,171,.55);color:#fff;background:rgba(255,255,255,.05)}.btn.ghost:hover{background:rgba(255,255,255,.12)}
+.btn.wine{background:var(--w7);color:#fff;box-shadow:0 12px 30px -14px rgba(74,15,34,.8)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #c99a4e;outline-offset:3px}
+.js .rv{opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform 1s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+.grain::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.12;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);mix-blend-mode:screen;pointer-events:none;animation:drift 24s ease-in-out infinite alternate}
+@keyframes drift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(4vw,3vh) scale(1.12)}100%{transform:translate(-3vw,-2vh) scale(.94)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2z"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9"/><path d="M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="8 12.5 11 15.5 16.5 9"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></symbol>
+<symbol id="i-left" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></symbol>
+<symbol id="i-right" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+<symbol id="i-ext" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></symbol>
+</defs></svg>
 
 <style>
-.top{background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px);z-index:10}
-@media(min-width:900px){.top{position:sticky;top:0}}
-.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 28px}
-.logo{display:flex;align-items:center;min-height:44px;color:var(--gold)}
-.logo .lg{--m:url(img/logo-word.png);width:156px;height:30px}
-.nav{display:flex;gap:2px 24px;overflow-x:auto;margin-left:auto;scrollbar-width:none}.nav::-webkit-scrollbar{display:none}
-.nav a{flex:none;display:flex;align-items:center;min-height:44px;color:var(--mute);text-decoration:none;font-size:15px}
-.nav a:hover{color:var(--ink)}
-.top .btn{min-height:44px;padding:8px 22px}
-@media(max-width:760px){.nav{order:3;flex-basis:100%;margin-left:0}.top .btn{margin-left:auto}.logo .lg{width:140px;height:27px}}
+.strip{position:relative;z-index:31;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:2px 18px;background:var(--w9);color:#ead7c1;font-size:14px;padding:5px 16px}
+.strip a{display:inline-flex;align-items:center;gap:8px;min-height:34px;color:#ead7c1;text-decoration:none}.strip a:hover{color:#fff}
+.strip .ico{width:16px;height:16px;color:var(--g)}.strip b{color:#fff;font-weight:600;letter-spacing:.02em;white-space:nowrap}
+@media(max-width:640px){.strip .lb,.strip .fbk{display:none}}
+.top{position:sticky;top:0;z-index:30;padding:8px max(5vw,18px);background:rgba(251,247,242,.84);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:box-shadow .3s,border-color .3s}
+.top.sc{box-shadow:0 12px 30px -20px rgba(42,20,24,.45);border-color:var(--ln)}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px}
+.logo{display:flex;align-items:center;min-height:46px;color:var(--gi)}.logo .lg{--m:url(img/logo-word.png);width:150px;height:29px}
+.nav{display:flex;gap:2px 22px;margin-left:auto;overflow-x:auto;scrollbar-width:none}.nav::-webkit-scrollbar{display:none}
+.nav a{position:relative;flex:none;display:flex;align-items:center;min-height:44px;color:var(--mu);text-decoration:none;font-size:15px;transition:color .2s}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:1px;background:var(--gi);transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.nav a:hover{color:var(--ink)}.nav a:hover::after{transform:scaleX(1)}
+.lang{display:flex;gap:2px;padding:3px;border:1px solid var(--ln);border-radius:999px;background:rgba(255,255,255,.7)}
+.lang button{min-width:40px;min-height:36px;border:0;border-radius:999px;background:none;font:600 12.5px/1 "Montserrat",sans-serif;letter-spacing:.06em;color:var(--mu);cursor:pointer;transition:background .25s,color .25s}
+.lang button[aria-pressed=true]{background:var(--w7);color:#fff}
+.top .btn{min-height:44px;padding:8px 20px}
+@media(max-width:900px){.nav{order:3;flex-basis:100%;margin-left:0}.lang{margin-left:auto}}
+@media(max-width:1280px){.top .btn{display:none}}
+@media(max-width:480px){.logo .lg{width:128px;height:25px}}
 </style>
-<header class="top"><div class="wrap">
-<a class="logo" href="#top" aria-label="D.Benefique — მთავარი"><span class="lg" aria-hidden="true"></span></a>
-<nav class="nav" aria-label="მენიუ"><a href="#products">პროდუქცია</a><a href="#elixir">Elixir of Radiance</a><a href="#nad">NAD+ პაჩები</a><a href="#faq">კითხვები</a><a href="#contact">კონტაქტი</a></nav>
-<a class="btn main" href="#contact">შეკვეთა</a>
+<div class="strip"><span class="lb" data-t="strip.lbl">შეკვეთა და კონსულტაცია:</span><a href="tel:+995504221920"><svg class="ico"><use href="#i-phone"/></svg><b>+995 504 22 19 20</b></a><a href="https://m.me/61588818337451" target="_blank" rel="noopener"><svg class="ico"><use href="#i-chat"/></svg>Messenger</a><a class="fbk" href="https://www.facebook.com/profile.php?id=61588818337451" target="_blank" rel="noopener"><svg class="ico"><use href="#i-users"/></svg>Facebook</a></div>
+<header class="top" id="top"><div class="wrap">
+<a class="logo" href="#home" data-aria="aria.home" aria-label="D.Benefique — მთავარი"><span class="lg" aria-hidden="true"></span></a>
+<nav class="nav" data-aria="aria.menu" aria-label="მენიუ"><a href="#products" data-t="nav.p">პროდუქცია</a><a href="#elixir">Elixir of Radiance</a><a href="#nad" data-t="nav.n">NAD+ პაჩები</a><a href="#gallery" data-t="nav.g">ფოტოები</a><a href="#faq" data-t="nav.f">კითხვები</a><a href="#contact" data-t="nav.c">კონტაქტი</a></nav>
+<div class="lang" role="group" data-aria="aria.lang" aria-label="ენის არჩევა"><button type="button" data-lang="ka" aria-pressed="true">KA</button><button type="button" data-lang="en" aria-pressed="false">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div>
+<a class="btn wine" href="#contact" data-t="cta.order">შეკვეთა</a>
 </div></header>
 
 <style>
-.hero{background:var(--wine) radial-gradient(ellipse 60% 55% at 50% 78%,rgba(146,52,75,.55),transparent 70%);color:#fff;text-align:center;padding-top:clamp(36px,5vw,72px);padding-bottom:0}
-.hero .wrap{display:flex;flex-direction:column;align-items:center}
-.tag{font:italic 400 clamp(22px,2.4vw,27px)/1.2 "Cormorant Garamond",Georgia,serif;color:var(--goldl);margin:0 0 14px}
-.hero h1{font-size:clamp(32px,4.4vw,50px);max-width:900px;color:#fff}
-.sub{max-width:62ch;margin:18px auto 0;color:#eddfe1;font-size:17px}
-.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:28px}
-.trip{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1fr);gap:clamp(10px,2vw,22px);align-items:start;width:min(900px,100%);margin-top:clamp(28px,4vw,44px);padding-bottom:clamp(26px,3.5vw,44px)}
-.trip figure{margin:0;border-radius:clamp(12px,1.8vw,22px);overflow:hidden;border:1px solid rgba(229,202,147,.4);box-shadow:0 24px 48px -24px rgba(0,0,0,.75);background:#2a0912}
-.trip img{display:block;width:100%;height:100%;object-fit:cover}
-.trip .sd{aspect-ratio:3/4;margin-top:clamp(18px,3.4vw,44px)}.trip .md{aspect-ratio:1}
-.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 30px;margin:0 calc(-1 * max(5vw,16px));padding:16px;list-style:none;color:#ead7c1;font-size:14.5px;border-top:1px solid rgba(229,202,147,.22)}
-.nw{white-space:nowrap}
-@media(max-width:600px){.cta{order:1;margin:0 0 28px}}
+.hero{position:relative;overflow:hidden;isolation:isolate;color:#fff;background:radial-gradient(120% 90% at 80% 10%,#6e1b36 0,transparent 55%),radial-gradient(90% 80% at 0% 100%,#3b0a1b 0,transparent 60%),linear-gradient(160deg,#4a0f22,#22060e 72%);padding:clamp(40px,6vw,88px) max(5vw,18px) clamp(56px,7vw,104px)}
+.hero .b1{width:min(46vw,640px);aspect-ratio:1;background:#a8465f;opacity:.5;top:-16%;right:-10%}
+.hero .b2{width:min(34vw,460px);aspect-ratio:1;background:#d9b77f;opacity:.2;bottom:-20%;left:22%;animation-duration:30s}
+.hero .b3{width:min(30vw,420px);aspect-ratio:1;background:#7a2440;opacity:.45;top:28%;left:-12%;animation-duration:36s}
+#dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(36px,5vw,72px);align-items:center;min-height:min(76vh,700px)}
+.tag{display:inline-flex;align-items:center;gap:14px;margin:0 0 18px;font:italic 400 clamp(20px,2.2vw,26px)/1.2 "Cormorant Garamond",serif;color:var(--g2)}
+.tag::before{content:"";width:40px;height:1px;background:linear-gradient(90deg,transparent,var(--g))}
+.hero h1{font-size:clamp(34px,4.6vw,60px);color:#fff}
+html[lang=en] .hero h1,html[lang=ru] .hero h1{font-size:clamp(40px,5.4vw,72px)}
+.hero .sub{max-width:56ch;margin:22px 0 0;color:#f0e2e4;font-size:clamp(16px,1.3vw,18px)}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.badges{display:flex;flex-wrap:wrap;gap:10px 24px;margin:34px 0 0;padding:0;list-style:none;color:#ead7c1;font-size:14.5px}
+.badges li{display:flex;align-items:center;gap:9px}.badges .ico{width:19px;height:19px;color:var(--g)}
+.up{animation:up 1.1s cubic-bezier(.2,.7,.2,1) both}.up:nth-child(2){animation-delay:.12s}.up:nth-child(3){animation-delay:.24s}.up:nth-child(4){animation-delay:.36s}.up:nth-child(5){animation-delay:.48s}
+@keyframes up{from{opacity:0;transform:translateY(26px)}}
+.comp{position:relative;width:100%;max-width:560px;height:clamp(440px,46vw,600px);margin-inline:auto;animation:up 1.3s .2s cubic-bezier(.2,.7,.2,1) both}
+.ring{position:absolute;left:50%;top:50%;width:min(96%,540px);aspect-ratio:1;translate:-50% -50%;border-radius:50%;border:1px dashed rgba(243,220,171,.35);animation:spin 70s linear infinite}
+.ring::before{content:"";position:absolute;inset:8%;border-radius:50%;border:1px solid rgba(243,220,171,.16)}
+@keyframes spin{to{rotate:360deg}}
+.arch{position:absolute;left:50%;top:50%;width:min(64%,360px);aspect-ratio:.72;translate:-50% -50%;display:flex;align-items:flex-end;padding:10px;border-radius:999px 999px 30px 30px;border:1px solid rgba(243,220,171,.6);background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,.02) 65%);box-shadow:0 50px 90px -40px rgba(0,0,0,.75),inset 0 1px 0 rgba(255,255,255,.3)}
+.arch img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:22px;box-shadow:0 24px 40px -22px rgba(0,0,0,.8)}
+.hx{position:absolute;left:50%;top:6%;height:40%;aspect-ratio:.6;translate:-50% 0;fill:none;stroke:var(--g2);stroke-linecap:round}
+.hx path{stroke-dasharray:0 11;animation:flow 2.4s linear infinite}@keyframes flow{to{stroke-dashoffset:-22}}
+.fl{position:absolute;border-radius:18px;overflow:hidden;border:1px solid rgba(243,220,171,.5);box-shadow:0 30px 60px -24px rgba(0,0,0,.8);animation:bob 7s ease-in-out infinite}
+.fl img{width:100%;height:100%;object-fit:cover}
+.f1{width:clamp(104px,14vw,176px);aspect-ratio:3/4;left:0;bottom:5%;rotate:-7deg}
+.f2{width:clamp(96px,12.5vw,156px);aspect-ratio:3/4;right:0;top:3%;rotate:6deg;animation-delay:-3.5s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+.pill{position:absolute;left:0;top:13%;display:flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);font-size:14px;white-space:nowrap;animation:bob 8s ease-in-out infinite -1.5s}
+.pill b{font:600 22px/1 "Cormorant Garamond",serif;color:var(--g2)}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;min-height:0}.hero .txt{text-align:center}.tag{justify-content:center}.hero .sub{margin-inline:auto}.hero .cta,.badges{justify-content:center}.comp{height:clamp(380px,104vw,520px)}}
 </style>
-<section class="band hero" id="top"><div class="wrap">
-<p class="tag">Elixir of Radiance</p>
-<h1>პრემიუმ კანის მოვლა და NAD+ პაჩები აშშ-დან</h1>
-<p class="sub">D.Benefique-ში ბუნება და მეცნიერება ერთად მუშაობს: Elixir of Radiance კანს ბზინვარებას უბრუნებს, NAD+ პაჩები კი ფორმულირებულია უჯრედული ენერგიის მხარდასაჭერად.</p>
-<div class="cta"><a class="btn gold" href="#products">პროდუქციის ნახვა</a><a class="btn line" href="https://m.me/61588818337451" target="_blank" rel="noopener">მოგვწერეთ Messenger-ში</a></div>
-<div class="trip">
-<figure class="sd"><img src="img/nad-patches-hands.webp" width="900" height="1200" alt="D.Benefique NAD+ პაჩების ფურცელი ხელში"></figure>
-<figure class="md"><img src="img/elixir-jar.webp" width="1024" height="1024" alt="Elixir of Radiance — D.Benefique-ის ქილა"></figure>
-<figure class="sd"><img src="img/nad-box-lamp.webp" width="900" height="1200" alt="NAD+ პაჩების შეფუთვა და ფურცლები"></figure>
+<section class="hero grain" id="home">
+<span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+<canvas id="dust" aria-hidden="true"></canvas>
+<div class="wrap">
+<div class="txt">
+<p class="tag up">Elixir of Radiance</p>
+<h1 class="h up" data-t="hero.h1">პრემიუმ კანის მოვლა და NAD+ პაჩები აშშ-დან</h1>
+<p class="sub up" data-t="hero.sub">D.Benefique-ში ბუნება და მეცნიერება ერთად მუშაობს: Elixir of Radiance კანს ბზინვარებას უბრუნებს, NAD+ პაჩები კი ფორმულირებულია უჯრედული ენერგიის მხარდასაჭერად.</p>
+<div class="cta up"><a class="btn gold" href="https://m.me/61588818337451" target="_blank" rel="noopener"><svg class="ico"><use href="#i-chat"/></svg><span data-t="hero.b1">მოგვწერეთ Messenger-ში</span></a><a class="btn ghost" href="tel:+995504221920"><svg class="ico"><use href="#i-phone"/></svg><span class="nw">+995 504 22 19 20</span></a></div>
+<ul class="badges up"><li><svg class="ico"><use href="#i-check"/></svg><span data-t="hero.ba1">წარმოებულია აშშ-ში</span></li><li><svg class="ico"><use href="#i-check"/></svg><span data-t="hero.ba2">ხარისხის მკაცრი კონტროლი</span></li><li><svg class="ico"><use href="#i-check"/></svg><span data-t="hero.ba3">კონსულტაცია ტელეფონით</span></li></ul>
+</div>
+<div class="comp" id="comp">
+<span class="ring" data-depth="10"></span>
+<div class="arch" data-depth="18">
+<svg class="hx" viewBox="0 0 120 200" aria-hidden="true"><path d="M60 6C96 34 24 62 60 92S96 150 60 194" stroke-width="5.5"/><path d="M60 6C24 34 96 62 60 92S24 150 60 194" stroke-width="3.4" opacity=".55"/></svg>
+<img src="img/elixir-jar.webp" width="1024" height="1024" data-alt="alt.jar" alt="Elixir of Radiance — D.Benefique-ის ქილა">
+</div>
+<figure class="fl f1" data-depth="34" style="margin:0"><img src="img/nad-patches-hands.webp" width="900" height="1200" data-alt="alt.hands" alt="NAD+ პაჩების ფურცელი ხელში"></figure>
+<figure class="fl f2" data-depth="28" style="margin:0"><img src="img/nad-box-lamp.webp" width="900" height="1200" data-alt="alt.lamp" alt="NAD+ პაჩების შეფუთვა და ფურცლები"></figure>
+<div class="pill" data-depth="24" data-t="hero.pill"><b>30</b> პაჩი · <b>8–10</b> სთ</div>
 </div>
 </div>
-<ul class="facts"><li>წარმოებულია აშშ-ში</li><li>ხარისხის მკაცრი კონტროლი</li><li>კონსულტაცია: <span class="nw">+995 504 22 19 20</span></li></ul>
 </section>
 
 <style>
-.prod h2,.faq h2{font-size:clamp(28px,3.4vw,40px)}
-.lead{color:var(--mute);margin:10px 0 0;max-width:60ch;font-size:17px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px;margin-top:36px}
-.card{display:flex;flex-direction:column;border-radius:24px;overflow:hidden;color:#fff;text-decoration:none}
-.card.w{background:linear-gradient(160deg,#661a2e,#3a0915)}.card.n{background:linear-gradient(160deg,#263769,#131b3a)}
-.card img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
-.card .tx{padding:clamp(20px,3vw,30px)}
-.card h3{font:500 30px/1.1 "Cormorant Garamond","Noto Serif Georgian",Georgia,serif;color:#fff}
-.card .k{color:var(--goldl);font-size:14px;margin:6px 0 10px}
-.card p{margin:0;color:#e9dee0;font-size:15.5px}
-.more{display:inline-block;margin-top:14px;color:var(--goldl);font-weight:500}.card:hover .more{text-decoration:underline}
+.mq{position:relative;overflow:hidden;background:var(--w9);color:var(--g2);border-block:1px solid rgba(243,220,171,.18);padding:17px 0}
+.mq .tr{display:flex;width:max-content;animation:mq 40s linear infinite}.mq:hover .tr{animation-play-state:paused}
+.mq ul{display:flex;margin:0;padding:0;list-style:none}
+.mq li{display:flex;align-items:center;gap:28px;padding-right:28px;white-space:nowrap;font:500 clamp(17px,1.6vw,21px)/1 "Cormorant Garamond","Noto Serif Georgian",serif;letter-spacing:.02em}
+.mq li::after{content:"✦";color:var(--g);font-size:.7em}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="mq" aria-hidden="true"><div class="tr">
+<ul><li data-t="mq.1">წარმოებულია აშშ-ში</li><li data-t="mq.2">პრემიუმ კანის მოვლა</li><li data-t="mq.3">NAD+ ტრანსდერმალური პაჩები</li><li data-t="mq.4">ხარისხის მკაცრი კონტროლი</li><li data-t="mq.5">ბუნება და მეცნიერება</li></ul>
+<ul><li data-t="mq.1">წარმოებულია აშშ-ში</li><li data-t="mq.2">პრემიუმ კანის მოვლა</li><li data-t="mq.3">NAD+ ტრანსდერმალური პაჩები</li><li data-t="mq.4">ხარისხის მკაცრი კონტროლი</li><li data-t="mq.5">ბუნება და მეცნიერება</li></ul>
+</div></div>
+
+<style>
+.prod{background:radial-gradient(60% 50% at 90% 0%,rgba(217,183,127,.22),transparent 70%),radial-gradient(50% 50% at 0% 100%,rgba(176,84,108,.12),transparent 70%),var(--iv)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 40px;margin-bottom:clamp(30px,4vw,52px)}
+.head .h{font-size:clamp(34px,4.2vw,56px)}
+.kick{margin:0 0 10px;font:italic 500 21px/1 "Cormorant Garamond",serif;color:var(--gi)}
+.lead{margin:0;max-width:50ch;color:var(--mu);font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:26px}
+.card{position:relative;display:flex;flex-direction:column;border-radius:28px;overflow:hidden;color:#fff;text-decoration:none;transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s;box-shadow:0 30px 60px -36px rgba(42,20,24,.6)}
+.card:hover{box-shadow:0 46px 80px -34px rgba(42,20,24,.65)}
+.card.w{background:linear-gradient(160deg,#6a1a33,#33091a)}.card.n{background:linear-gradient(160deg,#25336a,#0f1736)}
+.card .im{overflow:hidden;aspect-ratio:16/10}.card img{width:100%;height:100%;object-fit:cover;transition:transform 1.3s cubic-bezier(.2,.7,.2,1)}.card:hover img{transform:scale(1.07)}
+.card::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(520px circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,.13),transparent 45%);opacity:0;transition:opacity .4s}.card:hover::after{opacity:1}
+.card .tx{padding:clamp(22px,3vw,34px)}
+.card h3{margin:0;font:600 clamp(28px,2.6vw,36px)/1.1 "Cormorant Garamond","Noto Serif Georgian",serif}
+.card .k{margin:8px 0 12px;color:var(--g2);font-size:14px}.card p{margin:0;color:#ecdfe2;font-size:15.5px}
+.more{display:inline-flex;align-items:center;gap:8px;margin-top:18px;color:var(--g2);font-weight:500}.more .ico{transition:transform .35s}.card:hover .more .ico{transform:translateX(6px)}
 </style>
 <section class="band prod" id="products"><div class="wrap">
-<h2>პროდუქცია</h2>
-<p class="lead">ორი ყოველდღიური რიტუალი: ერთი კანისთვის, მეორე ენერგიისთვის.</p>
+<div class="head rv"><div><p class="kick">D.Benefique</p><h2 class="h" data-t="prod.h">პროდუქცია</h2></div><p class="lead" data-t="prod.lead">ორი ყოველდღიური რიტუალი: ერთი კანისთვის, მეორე ენერგიისთვის.</p></div>
 <div class="cards">
-<a class="card w" href="#elixir"><img src="img/elixir-card.webp" width="1200" height="750" loading="lazy" alt="Elixir of Radiance — D.Benefique"><div class="tx"><h3>Elixir of Radiance</h3><p class="k">კანის მოვლის პრემიუმ საშუალება</p><p>ყოველდღიური რიტუალი ბუნებისა და მეცნიერების ძალით: ღრმად კვებავს კანს და ბზინვარებას უბრუნებს.</p><span class="more">დაწვრილებით →</span></div></a>
-<a class="card n" href="#nad"><img src="img/nad-card.webp" width="1200" height="750" loading="lazy" alt="D.Benefique NAD+ პაჩების შეფუთვები"><div class="tx"><h3>NAD+ პაჩები</h3><p class="k">ტრანსდერმალური პაჩი · 30 ცალი შეფუთვაში</p><p>ფორმულირებულია NAD+-ის გამომუშავებისა და უჯრედული ენერგიის მხარდასაჭერად. მარტივია ყოველდღიურ გამოყენებაში.</p><span class="more">დაწვრილებით →</span></div></a>
+<a class="card w rv" href="#elixir"><div class="im"><img src="img/elixir-card.webp" width="1200" height="750" loading="lazy" data-alt="alt.card1" alt="Elixir of Radiance — D.Benefique"></div><div class="tx"><h3>Elixir of Radiance</h3><p class="k" data-t="c1.k">კანის მოვლის პრემიუმ საშუალება</p><p data-t="c1.p">ყოველდღიური რიტუალი ბუნებისა და მეცნიერების ძალით: ღრმად კვებავს კანს და ბზინვარებას უბრუნებს.</p><span class="more"><span data-t="more">დაწვრილებით</span><svg class="ico"><use href="#i-arrow"/></svg></span></div></a>
+<a class="card n rv" style="--d:.15s" href="#nad"><div class="im"><img src="img/nad-card.webp" width="1200" height="750" loading="lazy" data-alt="alt.card2" alt="D.Benefique NAD+ პაჩების შეფუთვები"></div><div class="tx"><h3 data-t="c2.h">NAD+ პაჩები</h3><p class="k" data-t="c2.k">ტრანსდერმალური პაჩი · 30 ცალი შეფუთვაში</p><p data-t="c2.p">ფორმულირებულია NAD+-ის გამომუშავებისა და უჯრედული ენერგიის მხარდასაჭერად. მარტივია ყოველდღიურ გამოყენებაში.</p><span class="more"><span data-t="more">დაწვრილებით</span><svg class="ico"><use href="#i-arrow"/></svg></span></div></a>
 </div>
 </div></section>
 
 <style>
-.elx{background:var(--pearl)}
-.elx .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:clamp(32px,5vw,80px);align-items:center}
-.elx h2{font:500 clamp(38px,4.6vw,54px)/1.05 "Cormorant Garamond",Georgia,serif;color:var(--rose)}
-.elx .q{font:400 clamp(20px,2.2vw,24px)/1.4 "Noto Serif Georgian",Georgia,serif;color:var(--gold);margin:14px 0 18px}
-.elx p{max-width:56ch}
-.elx .btn{margin-top:10px}
-.ben{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.ben li{display:flex;align-items:center;gap:18px;padding:22px 4px;border-bottom:1px solid var(--line);font:500 clamp(19px,2vw,23px)/1.3 "Noto Serif Georgian",Georgia,serif}
-.ben .lg{--m:url(img/logo-mark.png);flex:none;width:14px;height:33px;color:var(--gold)}
+.elx{overflow:hidden;background:radial-gradient(60% 70% at 100% 50%,rgba(176,84,108,.14),transparent 70%),linear-gradient(180deg,var(--pe),#f8f1ea)}
+.elx .bghx{position:absolute;right:-4%;top:50%;height:120%;translate:0 -50%;fill:none;stroke:var(--g);stroke-linecap:round;opacity:.35;pointer-events:none}
+.elx .bghx path{stroke-dasharray:0 16;animation:flow 5s linear infinite}
+.elx .wrap{position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:clamp(36px,5vw,80px);align-items:center}
+.elx .h{font:600 clamp(46px,5.6vw,76px)/1 "Cormorant Garamond",serif;color:var(--w7)}
+.elx .q{margin:18px 0 22px;font:400 clamp(20px,2.2vw,26px)/1.4 "Noto Serif Georgian","Cormorant Garamond",serif;color:var(--gi)}
+html[lang=en] .elx .q,html[lang=ru] .elx .q{font:italic 500 clamp(24px,2.6vw,32px)/1.3 "Cormorant Garamond",serif}
+.elx p{max-width:56ch;color:#4a3a3e}.elx .btn{margin-top:12px}
+.ben{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0;padding:0;list-style:none}
+.ben li{padding:26px 22px;border-radius:22px;background:rgba(255,255,255,.7);border:1px solid rgba(138,102,51,.2);box-shadow:0 22px 44px -32px rgba(74,15,34,.45);font:500 clamp(17px,1.6vw,20px)/1.35 "Noto Serif Georgian","Cormorant Garamond",serif;transition:transform .4s,box-shadow .4s,border-color .4s}
+html[lang=en] .ben li,html[lang=ru] .ben li{font:600 clamp(21px,1.9vw,24px)/1.25 "Cormorant Garamond",serif}
+.ben li:hover{transform:translateY(-6px);border-color:rgba(138,102,51,.45);box-shadow:0 32px 54px -32px rgba(74,15,34,.55)}
+.ben .lg{--m:url(img/logo-mark.png);width:18px;height:43px;margin-bottom:14px;color:var(--gi)}
+@media(max-width:520px){.ben{grid-template-columns:1fr}}
 </style>
-<section class="band elx" id="elixir"><div class="wrap">
-<div>
-<h2>Elixir of Radiance</h2>
-<p class="q">ბრწყინვალება არა მხოლოდ ჩანს, არამედ იქმნება.</p>
-<p>D.Benefique-ში გვჯერა, რომ კანის მოვლა ჩვეულებრივ რუტინაზე მეტია. ეს რიტუალია, რომელსაც ბუნება და მეცნიერება ერთად ქმნის.</p>
-<p>ყოველი დეტალი გააზრებულია: საგულდაგულოდ შერჩეული ინგრედიენტებიდან ფორმულამდე, რომელიც თქვენს კანთან ჰარმონიაში მუშაობს.</p>
-<a class="btn main" href="#contact">შეკვეთა</a>
+<section class="band elx" id="elixir">
+<svg class="bghx" viewBox="0 0 120 200" aria-hidden="true"><path d="M60 6C96 34 24 62 60 92S96 150 60 194" stroke-width="3"/><path d="M60 6C24 34 96 62 60 92S24 150 60 194" stroke-width="2" opacity=".6"/></svg>
+<div class="wrap">
+<div class="rv">
+<h2 class="h">Elixir of Radiance</h2>
+<p class="q" data-t="elx.q">ბრწყინვალება არა მხოლოდ ჩანს, არამედ იქმნება.</p>
+<p data-t="elx.p1">D.Benefique-ში გვჯერა, რომ კანის მოვლა ჩვეულებრივ რუტინაზე მეტია. ეს რიტუალია, რომელსაც ბუნება და მეცნიერება ერთად ქმნის.</p>
+<p data-t="elx.p2">ყოველი დეტალი გააზრებულია: საგულდაგულოდ შერჩეული ინგრედიენტებიდან ფორმულამდე, რომელიც თქვენს კანთან ჰარმონიაში მუშაობს.</p>
+<a class="btn wine" href="#contact" data-t="cta.order">შეკვეთა</a>
 </div>
-<ul class="ben" aria-label="Elixir of Radiance-ის თვისებები">
-<li><span class="lg" aria-hidden="true"></span>ღრმად კვებავს კანს</li>
-<li><span class="lg" aria-hidden="true"></span>ბუნებრივად აახალგაზრდავებს</li>
-<li><span class="lg" aria-hidden="true"></span>ბზინვარებას უბრუნებს</li>
-<li><span class="lg" aria-hidden="true"></span>უჯრედულ დონეზე უჭერს მხარს კანს</li>
+<ul class="ben">
+<li class="rv" style="--d:.05s"><span class="lg" aria-hidden="true"></span><span data-t="ben.1">ღრმად კვებავს კანს</span></li>
+<li class="rv" style="--d:.15s"><span class="lg" aria-hidden="true"></span><span data-t="ben.2">ბუნებრივად აახალგაზრდავებს</span></li>
+<li class="rv" style="--d:.25s"><span class="lg" aria-hidden="true"></span><span data-t="ben.3">ბზინვარებას უბრუნებს</span></li>
+<li class="rv" style="--d:.35s"><span class="lg" aria-hidden="true"></span><span data-t="ben.4">უჯრედულ დონეზე უჭერს მხარს კანს</span></li>
 </ul>
 </div></section>
 
 <style>
-.nad{background:var(--navy);color:#eef1fa}
-.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:clamp(28px,5vw,64px);align-items:center}
-.shot{display:block;width:100%;max-width:440px;height:auto;margin:auto;aspect-ratio:4/5;object-fit:cover;border-radius:22px;border:1px solid rgba(229,202,147,.35);box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
-.nad h2{font-size:clamp(30px,3.6vw,44px);color:#fff}
-.nad .duo p{color:#d3d9ec;max-width:58ch}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:28px 0 0;padding:0;list-style:none}
-.stats li{border-top:1px solid rgba(229,202,147,.45);padding-top:12px;font-size:14px;color:#c6cee6}
-.stats b{display:block;font:500 clamp(26px,3.4vw,42px)/1 "Cormorant Garamond","Noto Serif Georgian",Georgia,serif;color:var(--goldl);white-space:nowrap;margin-bottom:8px}
-.label{margin-top:clamp(36px,5vw,64px);background:var(--panel);color:var(--ink);border-radius:20px;padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px 40px}
-.label h3{font-size:19px;margin-bottom:12px;color:var(--panelh)}
-.label ul,.label ol{margin:0;padding-left:1.2em;font-size:15px;color:var(--mute)}.label li{margin-bottom:7px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0!important}
-.chips li{border:1px solid var(--line);border-radius:999px;padding:5px 12px;margin:0;font-size:14px;color:var(--ink)}
-.note{grid-column:1/-1;margin:0;padding-top:16px;border-top:1px solid var(--line);font-size:13.5px;color:var(--mute)}
-@media(max-width:600px){.shot{order:1}}
+.nad{overflow:hidden;color:#eef1fa;background:radial-gradient(70% 60% at 88% 8%,rgba(84,112,220,.28),transparent 60%),radial-gradient(60% 60% at 0% 100%,rgba(217,183,127,.13),transparent 60%),linear-gradient(170deg,#141d45,#0b1230)}
+.cells{position:absolute;inset:0;pointer-events:none;opacity:.75;background-image:radial-gradient(rgba(243,220,171,.24) 1.2px,transparent 1.7px),radial-gradient(rgba(150,180,255,.2) 1px,transparent 1.5px);background-size:46px 46px,74px 74px;background-position:0 0,23px 37px;animation:cells 50s linear infinite;-webkit-mask-image:radial-gradient(ellipse at 50% 40%,#000 25%,transparent 75%);mask-image:radial-gradient(ellipse at 50% 40%,#000 25%,transparent 75%)}
+@keyframes cells{to{background-position:46px -460px,97px -703px}}
+.nad .wrap{position:relative}
+.duo{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(34px,5vw,76px);align-items:center}
+.shot{position:relative;width:100%;max-width:460px;margin:auto}
+.shot img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px;border:1px solid rgba(243,220,171,.35);box-shadow:0 50px 90px -50px rgba(0,0,0,.95)}
+.pulse{position:absolute;left:60%;top:61.6%;width:16%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;pointer-events:none}
+.pulse::before,.pulse::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid rgba(243,220,171,.95);animation:pulse 2.6s ease-out infinite}
+.pulse::after{animation-delay:1.3s}
+@keyframes pulse{0%{transform:scale(.95);opacity:.95}100%{transform:scale(2);opacity:0}}
+.nad .h2{font-size:clamp(34px,4.2vw,56px);color:#fff}
+.nad .duo p{max-width:58ch;color:#d4daee}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:30px 0 0;padding:0;list-style:none}
+.stats li{padding:18px 14px;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid rgba(243,220,171,.22)}
+.stats b{display:block;margin-bottom:8px;font:600 clamp(32px,3.6vw,46px)/1 "Cormorant Garamond","Noto Serif Georgian",serif;color:var(--g2);white-space:nowrap}
+.stats .sl{display:block;font-size:13.5px;line-height:1.4;color:#c9d0ea}
+.sth{margin:clamp(52px,6vw,76px) 0 0;text-align:center;font-size:clamp(26px,2.8vw,36px);color:#fff}
+.steps{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:30px 0 0;padding:0;list-style:none;counter-reset:s}
+.steps::before{content:"";position:absolute;left:16%;right:16%;top:28px;height:2px;background:linear-gradient(90deg,var(--g),rgba(243,220,171,.2));transform:scaleX(0);transform-origin:left;transition:transform 1.6s cubic-bezier(.2,.7,.2,1) .3s}
+.steps.in::before{transform:scaleX(1)}
+.steps li{position:relative;text-align:center;color:#dfe4f5;font-size:15.5px}
+.steps li::before{counter-increment:s;content:counter(s);position:relative;z-index:1;display:grid;place-items:center;width:56px;height:56px;margin:0 auto 16px;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--g2),var(--g) 60%,#b98d4f);color:var(--w9);font:600 23px/1 "Cormorant Garamond",serif;box-shadow:0 0 0 7px rgba(243,220,171,.12),0 16px 30px -12px rgba(0,0,0,.6)}
+.label{margin-top:clamp(44px,5vw,68px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px 48px;padding:clamp(24px,3vw,40px);border-radius:26px;background:#fbf9f6;color:var(--ink);box-shadow:0 50px 90px -60px rgba(0,0,0,.95)}
+.label .h{margin-bottom:14px;font-size:21px;color:#1d2a5e}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{padding:6px 13px;border:1px solid var(--ln);border-radius:999px;font-size:14px;transition:background .25s,color .25s}.chips li:hover{background:#1d2a5e;color:#fff}
+.warn{margin:0;padding-left:1.2em;color:var(--mu);font-size:15px}.warn li{margin-bottom:7px}
+.note{grid-column:1/-1;margin:0;padding-top:16px;border-top:1px solid var(--ln);font-size:13.5px;color:var(--mu)}
+@media(max-width:900px){.duo{grid-template-columns:1fr}}
+@media(max-width:640px){.steps{grid-template-columns:1fr;gap:18px}.steps::before{left:27px;right:auto;top:10px;bottom:10px;width:2px;height:auto;transform:scaleY(0);transform-origin:top}.steps.in::before{transform:scaleY(1)}.steps li{display:grid;grid-template-columns:56px 1fr;gap:16px;align-items:center;text-align:left}.steps li::before{margin:0}}
 </style>
-<section class="band nad" id="nad"><div class="wrap">
+<section class="band nad" id="nad">
+<div class="cells"></div>
+<div class="wrap">
 <div class="duo">
-<img class="shot" src="img/nad-on-shoulder.webp" width="1000" height="1250" loading="lazy" alt="NAD+ პაჩი მხარზე">
-<div>
-<h2>NAD+ პაჩები</h2>
-<p>NAD+ ერთ-ერთი მთავარი მოლეკულაა, რომელზეც დამოკიდებულია, რამდენად ენერგიულად გრძნობთ თავს. დროთა განმავლობაში მისი დონე ორგანიზმში იკლებს.</p>
-<p>D.Benefique-ის NAD+ პაჩი ტრანსდერმალური ტექნოლოგიით მუშაობს და კანის მეშვეობით მოქმედებს. ის ფორმულირებულია NAD+-ის გამომუშავებისა და ჯანსაღი დაბერების მხარდასაჭერად.</p>
-<ul class="stats"><li><b>30</b>პაჩი შეფუთვაში</li><li><b>8–10 სთ</b>ტარების ხანგრძლივობა</li><li><b>აშშ</b>წარმოების ქვეყანა</li></ul>
+<div class="shot rv"><img src="img/nad-shoulder.webp" width="1000" height="1250" loading="lazy" data-alt="alt.shoulder" alt="NAD+ პაჩი მხარზე"><span class="pulse" aria-hidden="true"></span></div>
+<div class="rv" style="--d:.15s">
+<h2 class="h h2" data-t="c2.h">NAD+ პაჩები</h2>
+<p data-t="nad.p1">NAD+ ერთ-ერთი მთავარი მოლეკულაა, რომელზეც დამოკიდებულია, რამდენად ენერგიულად გრძნობთ თავს. დროთა განმავლობაში მისი დონე ორგანიზმში იკლებს.</p>
+<p data-t="nad.p2">D.Benefique-ის NAD+ პაჩი ტრანსდერმალური ტექნოლოგიით მუშაობს და კანის მეშვეობით მოქმედებს. ის ფორმულირებულია NAD+-ის გამომუშავებისა და ჯანსაღი დაბერების მხარდასაჭერად.</p>
+<ul class="stats"><li><b data-count="30">30</b><span class="sl" data-t="st.1">პაჩი შეფუთვაში</span></li><li><b><span data-count="8">8</span>–<span data-count="10">10</span></b><span class="sl" data-t="st.2">საათი ტარება</span></li><li><b data-t="st.v3">აშშ</b><span class="sl" data-t="st.3">წარმოების ქვეყანა</span></li></ul>
 </div>
 </div>
-<div class="label">
-<div><h3>შემადგენლობა</h3><ul class="chips"><li>NAD+</li><li>ნიკოტინამიდი</li><li>NAC (N-აცეტილცისტეინი)</li><li>ვიტამინი B5</li><li>ქოლინი</li><li>L-არგინინი</li><li>მწვანე ჩაის ექსტრაქტი</li></ul></div>
-<div><h3>გამოყენების წესი</h3><ol><li>დილით ააძრეთ ერთი პაჩი დამცავი ფირიდან.</li><li>დააკარით მკლავზე, მუცელზე, მხარზე ან წინამხარზე.</li><li>მოიხსენით 8–10 საათის შემდეგ.</li></ol></div>
-<div><h3>გაფრთხილება</h3><ul><li>მხოლოდ გარეგანი გამოყენებისთვის. მოერიდეთ თვალებთან შეხებას.</li><li>შეინახეთ ბავშვებისთვის მიუწვდომელ ადგილას.</li><li>ორსულობის, ძუძუთი კვების ან რაიმე სამედიცინო მდგომარეობის დროს გამოიყენეთ მხოლოდ ექიმთან კონსულტაციის შემდეგ.</li><li>გაღიზიანების ან ალერგიული რეაქციის შემთხვევაში შეწყვიტეთ გამოყენება.</li><li>შეინახეთ გრილ, მშრალ ადგილას, მზის პირდაპირი სხივებისგან მოშორებით.</li></ul></div>
-<p class="note">ეს განცხადებები არ შეფასებულა აშშ-ის სურსათისა და წამლის სააგენტოს (FDA) მიერ. პროდუქტი არ არის განკუთვნილი რაიმე დაავადების დიაგნოსტიკის, მკურნალობის, განკურნების ან პრევენციისთვის.</p>
+<h3 class="h sth rv" data-t="steps.h">როგორ გამოვიყენოთ</h3>
+<ol class="steps rv"><li data-t="step.1">დილით ააძრეთ ერთი პაჩი დამცავი ფირიდან.</li><li data-t="step.2">დააკარით მკლავზე, მუცელზე, მხარზე ან წინამხარზე.</li><li data-t="step.3">მოიხსენით 8–10 საათის შემდეგ.</li></ol>
+<div class="label rv">
+<div><h3 class="h" data-t="lab.ing">შემადგენლობა</h3><ul class="chips"><li>NAD+</li><li data-t="ing.2">ნიკოტინამიდი</li><li data-t="ing.3">NAC (N-აცეტილცისტეინი)</li><li data-t="ing.4">ვიტამინი B5</li><li data-t="ing.5">ქოლინი</li><li data-t="ing.6">L-არგინინი</li><li data-t="ing.7">მწვანე ჩაის ექსტრაქტი</li></ul></div>
+<div><h3 class="h" data-t="lab.warn">გაფრთხილება</h3><ul class="warn"><li data-t="w.1">მხოლოდ გარეგანი გამოყენებისთვის. მოერიდეთ თვალებთან შეხებას.</li><li data-t="w.2">შეინახეთ ბავშვებისთვის მიუწვდომელ ადგილას.</li><li data-t="w.3">ორსულობის, ძუძუთი კვების ან რაიმე სამედიცინო მდგომარეობის დროს გამოიყენეთ მხოლოდ ექიმთან კონსულტაციის შემდეგ.</li><li data-t="w.4">გაღიზიანების ან ალერგიული რეაქციის შემთხვევაში შეწყვიტეთ გამოყენება.</li><li data-t="w.5">შეინახეთ გრილ, მშრალ ადგილას, მზის პირდაპირი სხივებისგან მოშორებით.</li></ul></div>
+<p class="note" data-t="note">ეს განცხადებები არ შეფასებულა აშშ-ის სურსათისა და წამლის სააგენტოს (FDA) მიერ. პროდუქტი არ არის განკუთვნილი რაიმე დაავადების დიაგნოსტიკის, მკურნალობის, განკურნების ან პრევენციისთვის.</p>
 </div>
 </div></section>
 
 <style>
-.faq .wrap{max-width:860px}
-.qa{margin-top:24px;border-top:1px solid var(--line)}
-.qa details{border-bottom:1px solid var(--line)}
-.qa summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:44px;padding:18px 2px;font:500 18px/1.4 "Noto Serif Georgian",Georgia,serif}
+.gals{background:radial-gradient(50% 60% at 0% 0%,rgba(217,183,127,.18),transparent 70%),var(--iv)}
+.gctl{display:flex;gap:10px}
+.gctl button{display:grid;place-items:center;width:50px;height:50px;border-radius:50%;border:1px solid var(--ln);background:#fff;color:var(--ink);cursor:pointer;transition:background .25s,color .25s,transform .25s}
+.gctl button:hover{background:var(--w7);color:#fff;transform:translateY(-2px)}
+.gal{display:flex;gap:18px;margin:0;padding:6px 2px 20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;list-style:none}.gal::-webkit-scrollbar{display:none}
+.gal li{position:relative;flex:0 0 clamp(250px,29vw,350px);aspect-ratio:4/5;margin:0;overflow:hidden;border-radius:24px;scroll-snap-align:start;box-shadow:0 30px 60px -40px rgba(42,20,24,.7)}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform 1.3s cubic-bezier(.2,.7,.2,1)}.gal li:hover img{transform:scale(1.07)}
+.gal p{position:absolute;left:0;right:0;bottom:0;margin:0;padding:46px 20px 18px;background:linear-gradient(transparent,rgba(34,6,14,.82));color:#fff;font-size:15px}
+</style>
+<section class="band gals" id="gallery"><div class="wrap">
+<div class="head rv"><div><p class="kick">D.Benefique</p><h2 class="h" data-t="gal.h">ფოტოები</h2><p class="lead" style="margin-top:10px" data-t="gal.lead">D.Benefique-ის პროდუქცია ახლოდან.</p></div>
+<div class="gctl"><button type="button" id="gprev" data-aria="aria.prev" aria-label="წინა"><svg class="ico"><use href="#i-left"/></svg></button><button type="button" id="gnext" data-aria="aria.next" aria-label="შემდეგი"><svg class="ico"><use href="#i-right"/></svg></button></div></div>
+<ul class="gal rv" id="gal">
+<li><img src="img/nad-patches-hands.webp" width="900" height="1200" loading="lazy" data-alt="alt.hands" alt="NAD+ პაჩების ფურცელი ხელში"><p data-t="cap.1">NAD+ პაჩების ფურცელი</p></li>
+<li><img src="img/nad-box-lamp.webp" width="900" height="1200" loading="lazy" data-alt="alt.lamp" alt="NAD+ პაჩების შეფუთვა და ფურცლები"><p data-t="cap.2">შეფუთვა და პაჩები</p></li>
+<li><img src="img/nad-boxes.webp" width="900" height="1200" loading="lazy" data-alt="alt.card2" alt="D.Benefique NAD+ პაჩების შეფუთვები"><p data-t="cap.3">30 პაჩი შეფუთვაში</p></li>
+<li><img src="img/nad-shoulder.webp" width="1000" height="1250" loading="lazy" data-alt="alt.shoulder" alt="NAD+ პაჩი მხარზე"><p data-t="cap.4">პაჩი მხარზე</p></li>
+</ul>
+</div></section>
+
+<style>
+.faq{background:linear-gradient(180deg,var(--iv),var(--pe))}
+.faq .wrap{max-width:900px}.faq .head{justify-content:center;text-align:center}
+.qa details{margin-bottom:12px;border-radius:18px;background:#fff;border:1px solid var(--ln);transition:box-shadow .35s,border-color .35s}
+.qa details[open]{border-color:rgba(138,102,51,.35);box-shadow:0 24px 44px -32px rgba(74,15,34,.5)}
+.qa summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:62px;padding:16px 22px;cursor:pointer;list-style:none;font:500 18px/1.4 "Noto Serif Georgian","Cormorant Garamond",serif}
+html[lang=en] .qa summary,html[lang=ru] .qa summary{font:600 21px/1.3 "Cormorant Garamond",serif}
 .qa summary::-webkit-details-marker{display:none}
-.qa summary::after{content:"+";flex:none;font:400 28px/1 "Cormorant Garamond",Georgia,serif;color:var(--gold);transition:transform .2s}
-.qa details[open] summary::after{transform:rotate(45deg)}
-.qa details p{margin:0 0 20px;color:var(--mute);max-width:65ch}
+.qa summary::after{content:"";flex:none;width:11px;height:11px;border-right:2px solid var(--gi);border-bottom:2px solid var(--gi);transform:rotate(45deg) translate(-3px,-3px);transition:transform .35s}
+.qa details[open] summary::after{transform:rotate(225deg) translate(-3px,-3px)}
+.qa p{margin:0;padding:0 22px 20px;color:var(--mu);animation:fadeIn .45s ease}
+@keyframes fadeIn{from{opacity:0;transform:translateY(-6px)}}
 </style>
 <section class="band faq" id="faq"><div class="wrap">
-<h2>ხშირად დასმული კითხვები</h2>
-<div class="qa">
-<details open><summary>როგორ შევუკვეთო?</summary><p>მოგვწერეთ Facebook Messenger-ში ან დაგვირეკეთ ნომერზე <span class="nw">+995 504 22 19 20</span>. დაგეხმარებით შეკვეთაში და ყველა კითხვას გიპასუხებთ.</p></details>
-<details><summary>რა ღირს პროდუქცია?</summary><p>მიმდინარე ფასის გასაგებად მოგვწერეთ Messenger-ში ან დაგვირეკეთ.</p></details>
-<details><summary>შეიძლება რამდენიმე NAD+ პაჩის ერთად ტარება?</summary><p>დიახ, შეფუთვაზე მითითებული წესის მიხედვით რამდენიმე პაჩის ერთდროულად ტარება შესაძლებელია.</p></details>
-<details><summary>სად იწარმოება პროდუქცია?</summary><p>პროდუქცია წარმოებულია აშშ-ში. დისტრიბუტორია D.Benefique Lab Works (ნიუ-ჯერსი, აშშ).</p></details>
+<div class="head rv"><div><p class="kick">D.Benefique</p><h2 class="h" data-t="faq.h">ხშირად დასმული კითხვები</h2></div></div>
+<div class="qa rv">
+<details open><summary data-t="q.1">როგორ შევუკვეთო?</summary><p data-t="a.1">მოგვწერეთ Facebook Messenger-ში ან დაგვირეკეთ ნომერზე <span class="nw">+995 504 22 19 20</span>. დაგეხმარებით შეკვეთაში და ყველა კითხვას გიპასუხებთ.</p></details>
+<details><summary data-t="q.2">რა ღირს პროდუქცია?</summary><p data-t="a.2">მიმდინარე ფასის გასაგებად მოგვწერეთ Messenger-ში ან დაგვირეკეთ.</p></details>
+<details><summary data-t="q.3">შეიძლება რამდენიმე NAD+ პაჩის ერთად ტარება?</summary><p data-t="a.3">დიახ, შეფუთვაზე მითითებული წესის მიხედვით რამდენიმე პაჩის ერთდროულად ტარება შესაძლებელია.</p></details>
+<details><summary data-t="q.4">სად იწარმოება პროდუქცია?</summary><p data-t="a.4">პროდუქცია წარმოებულია აშშ-ში. დისტრიბუტორია D.Benefique Lab Works (ნიუ-ჯერსი, აშშ).</p></details>
 </div>
 </div></section>
 
 <style>
-.contact{background:var(--wine);color:#fff}
-.contact .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:32px;align-items:center}
-.contact h2{font-size:clamp(30px,3.6vw,44px);color:#fff}
-.contact p{color:#eddfe1;max-width:48ch;margin:14px 0 0}
-.phone{background:rgba(255,255,255,.05);border:1px solid rgba(229,202,147,.35);border-radius:22px;padding:clamp(22px,3vw,32px)}
-.num{display:block;font:500 clamp(30px,4vw,44px)/1.1 "Cormorant Garamond",Georgia,serif;color:var(--goldl);white-space:nowrap;text-decoration:none}
-.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-.fb{display:inline-block;margin-top:16px;color:#ead7c1;font-size:15px}
+.contact{overflow:hidden;isolation:isolate;color:#fff;background:radial-gradient(80% 70% at 100% 0%,rgba(176,84,108,.45),transparent 60%),radial-gradient(70% 70% at 0% 100%,rgba(217,183,127,.2),transparent 60%),linear-gradient(160deg,#4a0f22,#22060e)}
+.contact .b1{width:min(40vw,520px);aspect-ratio:1;background:#a8465f;opacity:.4;top:-20%;left:-8%}
+.contact .b2{width:min(30vw,400px);aspect-ratio:1;background:#d9b77f;opacity:.16;bottom:-25%;right:10%;animation-duration:30s}
+.contact .wrap{position:relative;z-index:2}
+.contact .head{align-items:end}.contact .h{font-size:clamp(38px,4.8vw,64px)}.contact .lead{color:#efdfe2}.contact .kick{color:var(--g2)}
+.ccards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:18px}
+.cc{display:flex;flex-direction:column;gap:12px;padding:28px 26px;border-radius:24px;background:rgba(255,255,255,.06);border:1px solid rgba(243,220,171,.3);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:transform .4s,background .4s,border-color .4s}
+.cc:hover{transform:translateY(-6px);background:rgba(255,255,255,.1);border-color:rgba(243,220,171,.6)}
+.cc .ic{display:grid;place-items:center;width:54px;height:54px;border-radius:16px;background:linear-gradient(135deg,var(--g2),var(--g));color:var(--w8)}.cc .ic .ico{width:25px;height:25px}
+.cc .lbl{font-size:14px;color:#e8d3c0}
+.cc .val{font:600 clamp(26px,2.5vw,32px)/1.15 "Cormorant Garamond",serif;color:#fff;text-decoration:none}
+.cc .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:6px}.cc .btn{min-height:46px;padding:10px 20px}
 </style>
-<section class="band contact" id="contact"><div class="wrap">
-<div><h2>დაგვიკავშირდით</h2><p>კონსულტაციისა და შეკვეთისთვის მოგვწერეთ Messenger-ში ან დაგვირეკეთ. სიამოვნებით გიპასუხებთ ყველა კითხვაზე.</p></div>
-<div class="phone">
-<a class="num" href="tel:+995504221920">+995 504 22 19 20</a>
-<div class="row"><a class="btn gold" href="https://m.me/61588818337451" target="_blank" rel="noopener">მოგვწერეთ Messenger-ში</a><a class="btn line" href="tel:+995504221920">დარეკვა</a><button class="btn line" id="copy" type="button">ნომრის კოპირება</button></div>
-<a class="fb" href="https://www.facebook.com/profile.php?id=61588818337451" target="_blank" rel="noopener">D.Benefique Lab Works — Facebook გვერდი</a>
+<section class="band contact grain" id="contact">
+<span class="blob b1"></span><span class="blob b2"></span>
+<div class="wrap">
+<div class="head rv"><div><p class="kick">D.Benefique</p><h2 class="h" data-t="ct.h">დაგვიკავშირდით</h2></div><p class="lead" data-t="ct.p">კონსულტაციისა და შეკვეთისთვის მოგვწერეთ Messenger-ში ან დაგვირეკეთ. სიამოვნებით გიპასუხებთ ყველა კითხვაზე.</p></div>
+<div class="ccards">
+<div class="cc rv"><span class="ic"><svg class="ico"><use href="#i-phone"/></svg></span><span class="lbl" data-t="cc.phone">ტელეფონი</span><a class="val nw" href="tel:+995504221920">+995 504 22 19 20</a><div class="row"><a class="btn gold" href="tel:+995504221920"><svg class="ico"><use href="#i-phone"/></svg><span data-t="cc.call">დარეკვა</span></a><button class="btn ghost" id="copy" type="button"><svg class="ico"><use href="#i-copy"/></svg><span id="copyt" data-t="cc.copy">კოპირება</span></button></div></div>
+<div class="cc rv" style="--d:.12s"><span class="ic"><svg class="ico"><use href="#i-chat"/></svg></span><span class="lbl">Messenger</span><a class="val" href="https://m.me/61588818337451" target="_blank" rel="noopener">D.Benefique</a><div class="row"><a class="btn gold" href="https://m.me/61588818337451" target="_blank" rel="noopener"><svg class="ico"><use href="#i-chat"/></svg><span data-t="cc.msg">მოგვწერეთ</span></a></div></div>
+<div class="cc rv" style="--d:.24s"><span class="ic"><svg class="ico"><use href="#i-users"/></svg></span><span class="lbl">Facebook</span><a class="val" href="https://www.facebook.com/profile.php?id=61588818337451" target="_blank" rel="noopener">D.Benefique Lab Works</a><div class="row"><a class="btn ghost" href="https://www.facebook.com/profile.php?id=61588818337451" target="_blank" rel="noopener"><svg class="ico"><use href="#i-ext"/></svg><span data-t="cc.fb">გვერდის ნახვა</span></a></div></div>
 </div>
 </div></section>
 
 <style>
-.foot{background:var(--foot);color:#cdb8b0;font-size:13.5px;padding:36px max(5vw,16px)}
-.foot .wrap{display:flex;flex-wrap:wrap;gap:18px 40px;justify-content:space-between;align-items:center}
-.foot .lg{--m:url(img/logo-full.png);width:190px;height:89px;color:#d7ba97}
-.foot p{margin:0;max-width:64ch}
+.foot{background:var(--w9);color:#cdb8b0;padding:52px max(5vw,18px) 30px;font-size:14.5px}
+.foot .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:30px 48px;align-items:start}
+.foot .lg{--m:url(img/logo-full.png);width:200px;height:93px;color:#d7ba97}
+.foot .ft{margin:14px 0 0;max-width:32ch}
+.foot h4{margin:0 0 12px;color:#fff;font:600 15px/1.3 "Montserrat","Noto Sans Georgian",sans-serif;letter-spacing:.02em}
+.foot ul{display:grid;gap:8px;margin:0;padding:0;list-style:none}.foot a{color:#ead7c1;text-decoration:none}.foot a:hover{color:#fff;text-decoration:underline}
+.foot .lang{border-color:rgba(243,220,171,.25);background:rgba(255,255,255,.05);width:max-content}.foot .lang button{color:#ead7c1}.foot .lang button[aria-pressed=true]{background:var(--g2);color:var(--w9)}
+.copyr{grid-column:1/-1;margin:0;padding-top:20px;border-top:1px solid rgba(243,220,171,.15);font-size:13px;color:#a8908a}
+.fab{display:none}
+@media(max-width:760px){.fab{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;gap:8px;padding:10px 12px;background:rgba(34,6,14,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid rgba(243,220,171,.25)}body{padding-bottom:70px}}
+.fab a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:999px;font-weight:600;text-decoration:none}
+.fab .c{background:linear-gradient(135deg,var(--g2),var(--g));color:var(--w8)}.fab .m{border:1px solid rgba(243,220,171,.6);color:#fff}
 </style>
 <footer class="foot"><div class="wrap">
-<span class="lg" role="img" aria-label="D.Benefique — Elixir of Radiance"></span>
-<p>© 2026 D.Benefique Lab Works · Proudly made in the USA<br>Distributed by D.Benefique Lab Works, 8 Campus Drive Arbor Circle South, Suite 105, PMB 1022, Parsippany, NJ 07054, USA</p>
+<div><span class="lg" role="img" aria-label="D.Benefique — Elixir of Radiance"></span><p class="ft" data-t="hero.h1">პრემიუმ კანის მოვლა და NAD+ პაჩები აშშ-დან</p></div>
+<div><h4 data-t="nav.c">კონტაქტი</h4><ul><li><a href="tel:+995504221920"><b class="nw">+995 504 22 19 20</b></a></li><li><a href="https://m.me/61588818337451" target="_blank" rel="noopener">Messenger</a></li><li><a href="https://www.facebook.com/profile.php?id=61588818337451" target="_blank" rel="noopener">Facebook</a></li></ul></div>
+<div><h4 data-t="foot.nav">ნავიგაცია</h4><ul><li><a href="#products" data-t="nav.p">პროდუქცია</a></li><li><a href="#elixir">Elixir of Radiance</a></li><li><a href="#nad" data-t="nav.n">NAD+ პაჩები</a></li><li><a href="#faq" data-t="nav.f">კითხვები</a></li></ul></div>
+<div><h4 data-t="foot.lang">ენა</h4><div class="lang" role="group" data-aria="aria.lang" aria-label="ენის არჩევა"><button type="button" data-lang="ka" aria-pressed="true">KA</button><button type="button" data-lang="en" aria-pressed="false">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div></div>
+<p class="copyr">© 2026 D.Benefique Lab Works · Proudly made in the USA<br>Distributed by D.Benefique Lab Works, 8 Campus Drive Arbor Circle South, Suite 105, PMB 1022, Parsippany, NJ 07054, USA</p>
 </div></footer>
+<nav class="fab" data-aria="aria.fab" aria-label="სწრაფი კონტაქტი"><a class="c" href="tel:+995504221920"><svg class="ico"><use href="#i-phone"/></svg><span data-t="cc.call">დარეკვა</span></a><a class="m" href="https://m.me/61588818337451" target="_blank" rel="noopener"><svg class="ico"><use href="#i-chat"/></svg>Messenger</a></nav>
 
 <script>{
-const b=document.getElementById('copy');
-b.addEventListener('click',async()=>{let ok=false;try{await navigator.clipboard.writeText('+995504221920');ok=true}catch(e){}b.textContent=ok?'ნომერი დაკოპირდა':'+995 504 22 19 20';setTimeout(()=>{b.textContent='ნომრის კოპირება'},2200)});
+const T={
+en:{"strip.lbl":"Orders & consultation:","nav.p":"Products","nav.n":"NAD+ Patches","nav.g":"Gallery","nav.f":"FAQ","nav.c":"Contact","cta.order":"Order now",
+"hero.h1":"Premium skincare and NAD+ patches from the USA","hero.sub":"At D.Benefique, nature and science work together: Elixir of Radiance restores your skin's natural glow, while our NAD+ patches are formulated to support cellular energy.","hero.b1":"Message us on Messenger","hero.ba1":"Made in the USA","hero.ba2":"Strict quality control","hero.ba3":"Consultation by phone","hero.pill":"<b>30</b> patches · <b>8–10</b> h",
+"mq.1":"Made in the USA","mq.2":"Premium skincare","mq.3":"NAD+ transdermal patches","mq.4":"Strict quality control","mq.5":"Nature meets science",
+"prod.h":"Our products","prod.lead":"Two daily rituals: one for your skin, one for your energy.","c1.k":"Premium skincare","c1.p":"A daily ritual powered by nature and science — it deeply nourishes the skin and restores its glow.","more":"Learn more","c2.h":"NAD+ Patches","c2.k":"Transdermal patch · 30 per pack","c2.p":"Formulated to support NAD+ production and cellular energy. Simple to use every day.",
+"elx.q":"Radiance isn't just seen — it's crafted.","elx.p1":"At D.Benefique, we believe skincare should be more than a routine — it should be a ritual powered by both nature and science.","elx.p2":"Every detail is created with intention — from carefully selected ingredients to a formula that works in harmony with your skin.","ben.1":"Nourishes deeply","ben.2":"Rejuvenates naturally","ben.3":"Restores your glow","ben.4":"Supports skin at a cellular level",
+"nad.p1":"NAD+ is one of the key molecules behind how energetic you feel — and its level in the body declines over time.","nad.p2":"D.Benefique NAD+ patches use transdermal technology that works through the skin. They are formulated to support NAD+ production and healthy aging.","st.1":"patches per pack","st.2":"hours of wear","st.3":"country of manufacture","st.v3":"USA",
+"steps.h":"How to use","step.1":"In the morning, peel one patch off the protective backing.","step.2":"Apply it to your arm, abdomen, shoulder or forearm.","step.3":"Remove it after 8–10 hours.",
+"lab.ing":"Ingredients","ing.2":"Nicotinamide","ing.3":"NAC (N-acetylcysteine)","ing.4":"Vitamin B5","ing.5":"Choline","ing.6":"L-arginine","ing.7":"Green tea extract",
+"lab.warn":"Warnings","w.1":"For external use only. Avoid contact with eyes.","w.2":"Keep out of reach of children.","w.3":"Do not use if you are pregnant, breastfeeding, or have any medical condition without consulting your healthcare professional.","w.4":"Discontinue use if any irritation or allergic reaction occurs.","w.5":"Store in a cool, dry place away from direct sunlight.","note":"These statements have not been evaluated by the U.S. Food and Drug Administration (FDA). This product is not intended to diagnose, treat, cure or prevent any disease.",
+"gal.h":"Gallery","gal.lead":"A closer look at D.Benefique.","cap.1":"A sheet of NAD+ patches","cap.2":"Box and patches","cap.3":"30 patches per pack","cap.4":"Worn on the shoulder",
+"faq.h":"Frequently asked questions","q.1":"How do I order?","a.1":"Message us on Facebook Messenger or call <span class=\"nw\">+995 504 22 19 20</span>. We'll help you place your order and answer any questions.","q.2":"How much do the products cost?","a.2":"For current prices, message us on Messenger or give us a call.","q.3":"Can I wear several NAD+ patches at once?","a.3":"Yes — according to the directions on the box, several patches can be worn at the same time.","q.4":"Where are the products made?","a.4":"Our products are made in the USA. Distributed by D.Benefique Lab Works (New Jersey, USA).",
+"ct.h":"Get in touch","ct.p":"For consultations and orders, message us on Messenger or give us a call. We're happy to answer any questions.","cc.phone":"Phone","cc.call":"Call","cc.copy":"Copy","cc.copied":"Copied","cc.msg":"Send a message","cc.fb":"Visit page","foot.nav":"Navigation","foot.lang":"Language",
+"alt.jar":"Elixir of Radiance — D.Benefique jar","alt.hands":"A sheet of NAD+ patches in hand","alt.lamp":"NAD+ patch box and sheets","alt.card1":"Elixir of Radiance — D.Benefique","alt.card2":"D.Benefique NAD+ patch boxes","alt.shoulder":"NAD+ patch on the shoulder",
+"aria.home":"D.Benefique — home","aria.menu":"Menu","aria.lang":"Choose language","aria.prev":"Previous","aria.next":"Next","aria.fab":"Quick contact"},
+ru:{"strip.lbl":"Заказ и консультация:","nav.p":"Продукция","nav.n":"NAD+ патчи","nav.g":"Галерея","nav.f":"Вопросы","nav.c":"Контакты","cta.order":"Заказать",
+"hero.h1":"Премиальный уход за кожей и NAD+ патчи из США","hero.sub":"В D.Benefique природа и наука работают вместе: Elixir of Radiance возвращает коже сияние, а NAD+ патчи созданы для поддержки клеточной энергии.","hero.b1":"Написать в Messenger","hero.ba1":"Произведено в США","hero.ba2":"Строгий контроль качества","hero.ba3":"Консультация по телефону","hero.pill":"<b>30</b> патчей · <b>8–10</b> ч",
+"mq.1":"Произведено в США","mq.2":"Премиальный уход за кожей","mq.3":"Трансдермальные NAD+ патчи","mq.4":"Строгий контроль качества","mq.5":"Природа и наука",
+"prod.h":"Наша продукция","prod.lead":"Два ежедневных ритуала: один для кожи, другой для энергии.","c1.k":"Премиальный уход за кожей","c1.p":"Ежедневный ритуал, в котором соединяются природа и наука: глубоко питает кожу и возвращает ей сияние.","more":"Подробнее","c2.h":"NAD+ патчи","c2.k":"Трансдермальный патч · 30 шт. в упаковке","c2.p":"Созданы для поддержки выработки NAD+ и клеточной энергии. Просты в ежедневном использовании.",
+"elx.q":"Сияние не просто видно — его создают.","elx.p1":"В D.Benefique мы верим, что уход за кожей — это больше, чем рутина. Это ритуал, в котором соединяются природа и наука.","elx.p2":"Каждая деталь продумана — от тщательно подобранных ингредиентов до формулы, которая работает в гармонии с вашей кожей.","ben.1":"Глубоко питает","ben.2":"Естественно омолаживает","ben.3":"Возвращает сияние","ben.4":"Поддерживает кожу на клеточном уровне",
+"nad.p1":"NAD+ — одна из ключевых молекул, от которой зависит, насколько энергичным вы себя чувствуете. Со временем её уровень в организме снижается.","nad.p2":"Патчи D.Benefique NAD+ работают по трансдермальной технологии — через кожу. Они созданы для поддержки выработки NAD+ и здорового старения.","st.1":"патчей в упаковке","st.2":"часов ношения","st.3":"страна производства","st.v3":"США",
+"steps.h":"Как использовать","step.1":"Утром снимите один патч с защитной плёнки.","step.2":"Наклейте его на руку, живот, плечо или предплечье.","step.3":"Снимите через 8–10 часов.",
+"lab.ing":"Состав","ing.2":"Никотинамид","ing.3":"NAC (N-ацетилцистеин)","ing.4":"Витамин B5","ing.5":"Холин","ing.6":"L-аргинин","ing.7":"Экстракт зелёного чая",
+"lab.warn":"Предупреждения","w.1":"Только для наружного применения. Избегайте попадания в глаза.","w.2":"Хранить в недоступном для детей месте.","w.3":"Не используйте при беременности, кормлении грудью или каком-либо заболевании без консультации с врачом.","w.4":"Прекратите использование при раздражении или аллергической реакции.","w.5":"Хранить в прохладном сухом месте, вдали от прямых солнечных лучей.","note":"Эти утверждения не оценивались Управлением по контролю за продуктами и лекарствами США (FDA). Продукт не предназначен для диагностики, лечения, излечения или профилактики каких-либо заболеваний.",
+"gal.h":"Галерея","gal.lead":"Продукция D.Benefique крупным планом.","cap.1":"Лист NAD+ патчей","cap.2":"Упаковка и патчи","cap.3":"30 патчей в упаковке","cap.4":"Патч на плече",
+"faq.h":"Частые вопросы","q.1":"Как заказать?","a.1":"Напишите нам в Facebook Messenger или позвоните по номеру <span class=\"nw\">+995 504 22 19 20</span>. Мы поможем оформить заказ и ответим на все вопросы.","q.2":"Сколько стоит продукция?","a.2":"Чтобы узнать актуальные цены, напишите нам в Messenger или позвоните.","q.3":"Можно ли носить несколько NAD+ патчей одновременно?","a.3":"Да, согласно инструкции на упаковке, можно носить несколько патчей одновременно.","q.4":"Где производится продукция?","a.4":"Продукция произведена в США. Дистрибьютор — D.Benefique Lab Works (Нью-Джерси, США).",
+"ct.h":"Свяжитесь с нами","ct.p":"Для консультации и заказа напишите нам в Messenger или позвоните. С радостью ответим на все вопросы.","cc.phone":"Телефон","cc.call":"Позвонить","cc.copy":"Копировать","cc.copied":"Скопировано","cc.msg":"Написать","cc.fb":"Открыть страницу","foot.nav":"Навигация","foot.lang":"Язык",
+"alt.jar":"Elixir of Radiance — баночка D.Benefique","alt.hands":"Лист NAD+ патчей в руках","alt.lamp":"Упаковка и листы NAD+ патчей","alt.card1":"Elixir of Radiance — D.Benefique","alt.card2":"Упаковки NAD+ патчей D.Benefique","alt.shoulder":"NAD+ патч на плече",
+"aria.home":"D.Benefique — главная","aria.menu":"Меню","aria.lang":"Выбор языка","aria.prev":"Назад","aria.next":"Вперёд","aria.fab":"Быстрая связь"}
+};
+const KA={"cc.copied":"დაკოპირდა"};
+document.querySelectorAll('[data-t]').forEach(el=>{if(!(el.dataset.t in KA))KA[el.dataset.t]=el.innerHTML});
+document.querySelectorAll('[data-alt]').forEach(el=>{KA[el.dataset.alt]=el.alt});
+document.querySelectorAll('[data-aria]').forEach(el=>{KA[el.dataset.aria]=el.getAttribute('aria-label')});
+let cur='ka';
+const tr=k=>cur==='ka'?KA[k]:(T[cur][k]??KA[k]);
+function setLang(l){
+  if(!T[l]&&l!=='ka')l='ka';cur=l;document.documentElement.lang=l;
+  document.querySelectorAll('[data-t]').forEach(el=>{const v=tr(el.dataset.t);if(v!=null)el.innerHTML=v});
+  document.querySelectorAll('[data-alt]').forEach(el=>{const v=tr(el.dataset.alt);if(v)el.alt=v});
+  document.querySelectorAll('[data-aria]').forEach(el=>{const v=tr(el.dataset.aria);if(v)el.setAttribute('aria-label',v)});
+  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===l)));
+  try{localStorage.setItem('dbf-lang',l)}catch(e){}
+}
+document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+let saved=null;try{saved=localStorage.getItem('dbf-lang')}catch(e){}
+if(saved&&saved!=='ka')setLang(saved);
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const top=document.getElementById('top');
+const onScroll=()=>top.classList.toggle('sc',scrollY>40);addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+function countUp(el){const end=+el.dataset.count;if(reduce){el.textContent=end;return}const t0=performance.now(),dur=1500;const step=t=>{const k=Math.min((t-t0)/dur,1);el.textContent=Math.round(end*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}
+const rvs=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(countUp);io.unobserve(e.target)}}},{threshold:.14,rootMargin:'0px 0px -40px 0px'});
+  rvs.forEach(el=>io.observe(el));
+}else rvs.forEach(el=>el.classList.add('in'));
+
+const hero=document.getElementById('home'),cv=document.getElementById('dust'),ctx=cv.getContext&&cv.getContext('2d');
+let W=0,H=0,ps=[],raf=0,vis=true;
+function size(){const r=cv.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;cv.width=Math.round(W*d);cv.height=Math.round(H*d);ctx.setTransform(d,0,0,d,0,0);ps=Array.from({length:Math.round(Math.min(80,W/16))},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.7+.4,v:Math.random()*.35+.08,a:Math.random()*6.28,s:Math.random()*.02+.006}))}
+function draw(){ctx.clearRect(0,0,W,H);for(const p of ps){p.y-=p.v;p.a+=p.s;if(p.y<-6){p.y=H+6;p.x=Math.random()*W}const o=.3+.35*Math.sin(p.a);ctx.beginPath();ctx.arc(p.x+Math.sin(p.a)*7,p.y,p.r,0,6.283);ctx.fillStyle='rgba(243,220,171,'+o.toFixed(3)+')';ctx.fill()}}
+function loop(){draw();raf=vis?requestAnimationFrame(loop):0}
+if(ctx){size();addEventListener('resize',()=>{size();if(reduce)draw()});if(reduce)draw();else{
+  if('IntersectionObserver' in window)new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis&&!raf)raf=requestAnimationFrame(loop)}).observe(hero);
+  document.addEventListener('visibilitychange',()=>{vis=!document.hidden;if(vis&&!raf)raf=requestAnimationFrame(loop)});
+  raf=requestAnimationFrame(loop)}}
+
+const fine=matchMedia('(pointer: fine)').matches;
+if(fine&&!reduce){
+  const comp=document.getElementById('comp'),layers=comp.querySelectorAll('[data-depth]');
+  hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;layers.forEach(l=>{const d=+l.dataset.depth;l.style.translate=l.classList.contains('ring')||l.classList.contains('arch')?`calc(-50% + ${x*d}px) calc(-50% + ${y*d}px)`:`${x*d}px ${y*d}px`})});
+  document.querySelectorAll('.card').forEach(c=>{
+    c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.setProperty('--rx',(-y*6).toFixed(2)+'deg');c.style.setProperty('--ry',(x*8).toFixed(2)+'deg');c.style.setProperty('--mx',((x+.5)*100).toFixed(1)+'%');c.style.setProperty('--my',((y+.5)*100).toFixed(1)+'%')});
+    c.addEventListener('pointerleave',()=>{c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg')});
+  });
+}
+
+const gal=document.getElementById('gal');
+const slide=dir=>{const li=gal.querySelector('li');const step=li?li.getBoundingClientRect().width+18:300;gal.scrollBy({left:dir*step,behavior:reduce?'auto':'smooth'})};
+document.getElementById('gprev').addEventListener('click',()=>slide(-1));
+document.getElementById('gnext').addEventListener('click',()=>slide(1));
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight')slide(1);if(e.key==='ArrowLeft')slide(-1)});
+gal.tabIndex=0;
+
+const cb=document.getElementById('copy'),ct=document.getElementById('copyt');
+cb.addEventListener('click',async()=>{let ok=false;try{await navigator.clipboard.writeText('+995504221920');ok=true}catch(e){}ct.textContent=ok?tr('cc.copied'):'+995 504 22 19 20';setTimeout(()=>{ct.textContent=tr('cc.copy')},2200)});
 }</script>
 </body>
 </html>
